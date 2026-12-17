@@ -3,6 +3,9 @@ title: "How to check an AI answer against your notes"
 niv:
   version: 1
   icon: ph:check-circle:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-claude-code-practice.png
   properties:
     - id: title
       label: Title

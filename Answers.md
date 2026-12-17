@@ -3,6 +3,9 @@ title: "Answer key for the Claude Code supplier exercise"
 niv:
   version: 1
   icon: ph:seal-check:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-claude-code-practice.png
   properties:
     - id: title
       label: Title

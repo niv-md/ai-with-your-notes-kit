@@ -3,6 +3,9 @@ title: "Decision record template with linked sources"
 niv:
   version: 1
   icon: ph:scales:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-claude-code-practice.png
   properties:
     - id: title
       label: Title

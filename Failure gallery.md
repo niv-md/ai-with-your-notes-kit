@@ -3,6 +3,9 @@ title: "Five wrong AI answers and the checks that catch them"
 niv:
   version: 1
   icon: ph:warning-octagon:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-claude-code-practice.png
   properties:
     - id: title
       label: Title

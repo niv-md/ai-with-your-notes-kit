@@ -3,6 +3,9 @@ title: "CLAUDE.md rules that make Claude Code cite your notes"
 niv:
   version: 1
   icon: ph:gear-six:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-claude-code-practice.png
   properties:
     - id: title
       label: Title

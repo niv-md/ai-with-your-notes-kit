@@ -36,7 +36,8 @@ Every answer names the note it came from and quotes the line. When the notes don
 | `Decision template.md` | Where a checked answer becomes a decision, next to its sources. |
 | `Your own sources.md` | A worksheet for doing it again with two sources of your own. |
 
-The answer key and the templates sit outside `Supplier test/` on purpose: if Claude Code could read them, it could quote the answer key instead of the notes.
+> [!tip]
+> The answer key and the templates sit outside `Supplier test/` on purpose: if Claude Code could read them, it could quote the answer key instead of the notes.
 
 ## Start in 5 minutes
 
@@ -58,7 +59,8 @@ Open a new terminal and run `claude` to sign in.
 
 **Done when** you've run prompt 1 and prompt 5, every number in Claude's answers is traced to a line, and asking again at 299 units changed the answer.
 
-What Claude Code reads goes to Anthropic, under its terms. Practise with the sample notes before you point it at client or personal notes.
+> [!warning]
+> What Claude Code reads goes to Anthropic, under its terms. Practise with the sample notes before you point it at client or personal notes.
 
 ## Optional: niv mcp
 
@@ -77,3 +79,9 @@ This adds niv for this folder only, and only for you. Start `claude` again in th
 Niv's chat runs the Claude Code you installed, on your device, with your own account. Choose a Claude Code model in the menu under the message box, type **@** to bring a note into the message, and paste a prompt.
 
 Niv is free on Mac, Windows and Linux; iOS and Android coming soon.
+
+```niv:button
+label: Download Niv
+link: https://niv.md/download
+style: primary
+```

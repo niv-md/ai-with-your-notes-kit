@@ -3,6 +3,9 @@ title: "Supplier B: sample quote for the Claude Code exercise"
 niv:
   version: 1
   icon: ph:truck:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-claude-code-practice.png
   properties:
     - id: title
       label: Title

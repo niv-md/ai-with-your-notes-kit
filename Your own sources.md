@@ -3,6 +3,9 @@ title: "Worksheet: check AI answers against your own sources"
 niv:
   version: 1
   icon: ph:note-pencil:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-claude-code-practice.png
   properties:
     - id: title
       label: Title

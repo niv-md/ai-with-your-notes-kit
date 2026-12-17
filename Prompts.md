@@ -3,6 +3,9 @@ title: "Claude Code prompts that cite your notes"
 niv:
   version: 1
   icon: ph:chat-text:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-claude-code-practice.png
   properties:
     - id: title
       label: Title
