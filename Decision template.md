@@ -14,7 +14,7 @@ niv:
 ---
 
 > [!tip] How to use this note (delete this box)
-> Duplicate this note for each decision, and name the copy after the decision, such as Supplier decision. Write the answer in your own words and link every source, so the next person who asks "why?" is one click from the reason.
+> Copy this note for each decision, into the folder with its sources. For the practice notes, call the copy Decisions. Write the answer in your own words and link every source, so the next person who asks "why?" is one click from the reason.
 > **Done when:** every line in Sources links a note and quotes the line it relies on.
 > **Common mistake:** writing the decision without the gaps. What the notes didn't say is part of why you decided the way you did.
 
@@ -24,7 +24,7 @@ Fill it in after the answer passes [[Check an answer]].
 
 [The decision, as one sentence.]
 
-> Example: For 300 units ordered before 1 April, we order from Supplier B: it costs 60 less, with shipping included.
+> Example: Drafts are due in week 8, because the presentation moved to week 9.
 
 ## Date and who decided
 
@@ -34,7 +34,7 @@ Fill it in after the answer passes [[Check an answer]].
 
 - [Link to the source note]: "[the line it relies on]"
 
-> Example: Supplier B: "Shipping is included on orders of 300 units or more."
+> Example: Professor's email: "The presentation moves to week 9."
 
 ## What the notes don't say
 
@@ -42,4 +42,4 @@ Fill it in after the answer passes [[Check an answer]].
 
 ## When to look at this again
 
-[A date, or the event that would change the decision, such as a new price.]
+[A date, or the event that would change the decision, such as another email.]

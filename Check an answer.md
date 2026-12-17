@@ -15,34 +15,34 @@ niv:
 
 > [!tip] How to use this note (delete this box)
 > Run this on any answer before you use it. Open each note the answer names: a check only counts if you read the line yourself.
-> **Done when:** every number is traced to a line, and the edge test changes the answer where the notes say it should.
-> **Common mistake:** checking only that the quotes exist. A real quote can still be the wrong note, an old price, or a condition that doesn't apply.
+> **Done when:** every date, name and number is traced to a line, and the edge test changes the answer where the notes say it should.
+> **Common mistake:** checking only that the quotes exist. A real quote can still be from the wrong note, an old date, or a rule that doesn't apply.
 
 The prompts are in [[Prompts]]. Real wrong answers, and which check catches each, are in [[Failure gallery]].
 
 ## 0. Predict first
 
-Before you ask, write your own answer in one line, from the notes. You'll see what Claude got wrong faster, and you'll notice when your own reading was wrong too.
+Before you ask, write your own answer in one line, from the notes. You'll see what the agent got wrong faster, and you'll notice when your own reading was wrong too.
 
-## 1. Every number has a note and a line
+## 1. Every fact has a note and a line
 
-- [ ] Each fact or number names a note.
+- [ ] Each date, name and number names a note.
 - [ ] The quoted line is really in that note, word for word.
-- [ ] Calculations show where each number came from, and the arithmetic is right.
+- [ ] Anything worked out, such as a deadline, shows each step and where each piece came from.
 
-A number with no source is a guess. Ask: "Which note and which line does this number come from?"
+A fact with no source is a guess. Ask: "Which note and which line does this come from?"
 
 ## 2. The edges are right
 
-- [ ] Conditions in the notes were applied: minimums, dates, "only if", "below that".
-- [ ] The answer changes on the side of the edge where the notes say it should.
+- [ ] Rules in the notes were applied: "the week before", "only if", "from".
 - [ ] If two notes give different values, the answer used the one that applies, and said why.
+- [ ] The answer changes on the side of the edge where the notes say it should.
 
-Ask the same question again with a number on the other side of the edge. For the practice notes: Supplier B includes shipping from 300 units, so ask for 300 units, then for 299. Its price changes on 1 April, so ask for an order before that date, then after.
+Ask the same question again from the other side of the edge. For the practice notes: the professor's email arrived in week 6, so ask again "as of week 5". The presentation goes back to week 10 and drafts to week 9.
 
 ## 3. Nothing was added
 
-- [ ] No taxes, discounts, currencies, dates or names that aren't in the notes.
+- [ ] No owners, dates or tasks that aren't in the notes.
 - [ ] Gaps are marked "The notes don't say", not filled in.
 - [ ] The answer says which notes it read. If it skipped some, ask it to read them.
 

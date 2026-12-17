@@ -1,5 +1,5 @@
 ---
-title: "Supplier B price update: sample email for the exercise"
+title: "Professor's email: sample update for the AI exercise"
 niv:
   version: 1
   icon: ph:envelope-simple:fill:blue
@@ -10,11 +10,11 @@ niv:
     - id: title
       label: Title
       type: text
-      value: "Supplier B price update: sample email for the exercise"
+      value: "Professor's email: sample update for the AI exercise"
 ---
 
 Sample data for the exercise.
 
-Email from Supplier B, received 10 March:
+Email from the professor, received in week 6:
 
-From 1 April, the price is 4.40 per unit. Shipping terms don't change.
+The presentation moves to week 9. Everything else stays the same.

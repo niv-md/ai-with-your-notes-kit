@@ -1,5 +1,5 @@
 ---
-title: "Claude Code with your notes kit: prompts, rules and checks"
+title: "AI with your notes kit: prompts, rules and checks"
 niv:
   version: 1
   icon: ph:terminal-window:fill:blue
@@ -10,73 +10,66 @@ niv:
     - id: title
       label: Title
       type: text
-      value: "Claude Code with your notes kit: prompts, rules and checks"
+      value: "AI with your notes kit: prompts, rules and checks"
 ---
 
-# Claude Code with your notes kit
+# AI with your notes kit
 
-Ask Claude Code about your own Markdown notes and get answers you can check. The kit has practice notes with a real gap and a real price change, prompts that force a citation, rules for your CLAUDE.md, a checklist, an answer key, and a gallery of wrong answers with the check that catches each one.
+Ask any AI agent that can open a folder about your own Markdown notes, and get answers you can check. The kit has practice notes from a group project, with a changed date and a missing owner, rules your agent reads from the folder, prompts that force a citation, a checklist, an answer key, and a gallery of wrong answers with the check that catches each one.
 
-Goes with the Niv Academy guide "Use Claude Code with your Markdown notes".
+Goes with the Niv Academy guide "Use any AI agent with your notes and make it cite sources".
 
 ## The rule
 
-Every answer names the note it came from and quotes the line. When the notes don't say something, the answer says so instead of guessing. Everything in this kit pushes Claude Code toward that rule, and gives you a way to check it.
+Every answer names the note it came from and quotes the line. When the notes don't say something, the answer says so instead of guessing. Everything in this kit pushes your agent toward that rule, and gives you a way to check it.
 
 ## What's inside
 
 | File | What it is |
 |---|---|
-| `Supplier test/` | The practice notes, and the only folder Claude Code reads. Supplier A and Supplier B are the notes from the guide. A later price email and a lead-time note make the answers harder. |
-| `CLAUDE.md rules.md` | Rules to paste into your CLAUDE.md: cite the note and the line, never fill a gap, no invented currency, newest note wins. |
+| `Group project/` | The practice notes, and the only folder your agent opens: Brief, Professor's email and Who does what, plus a CLAUDE.md and an AGENTS.md with the rules. |
+| `Agent rules.md` | The same rules, to paste into the CLAUDE.md or AGENTS.md of your own notes folder. |
 | `Prompts.md` | Seven prompts: answer, compare, summarize, find contradictions, find what's missing, write a decision, check your own answer. |
 | `Check an answer.md` | Predict first, then three checks on any answer. |
 | `Answers.md` | What a good answer to each prompt contains, for the practice notes. Read it after you've tried. |
 | `Failure gallery.md` | Five wrong answers and the check that catches each. |
 | `Decision template.md` | Where a checked answer becomes a decision, next to its sources. |
-| `Your own sources.md` | A worksheet for doing it again with two sources of your own. |
+| `Your own sources.md` | A worksheet for doing it again with sources of your own. |
 
 > [!tip]
-> The answer key and the templates sit outside `Supplier test/` on purpose: if Claude Code could read them, it could quote the answer key instead of the notes.
+> The answer key and the templates sit outside `Group project/` on purpose: if your agent could read them, it could quote the answer key instead of the notes.
 
 ## Start in 5 minutes
 
 1. **Copy this folder** somewhere on your computer. It's plain Markdown: open it in Niv or any editor.
-2. **Install Claude Code** if you don't have it:
+2. **Open `Group project/` in your agent.** Any agent that can open a folder on your computer works. Use the one you have; its own docs show how:
+   - Claude app, in Claude Code: [Claude Code desktop docs](https://code.claude.com/docs/en/desktop)
+   - Claude Code in a terminal: run `claude` in the folder. [Claude Code docs](https://code.claude.com/docs/en/setup)
+   - ChatGPT app: add the folder to a project. [ChatGPT projects docs](https://learn.chatgpt.com/docs/projects)
+   - Codex in a terminal: run `codex` in the folder. [Codex CLI docs](https://learn.chatgpt.com/docs/codex/cli)
+   - OpenCode: run `opencode` in the folder. [OpenCode docs](https://opencode.ai/docs/)
+3. **The rules are already there.** `Group project/` has a CLAUDE.md, for Claude, and an AGENTS.md, for ChatGPT, Codex and OpenCode, with the same rules. Your agent reads the one it knows when it opens the folder.
+4. **Predict, ask, check.** Write your own answer to prompt 1 first, as [[Check an answer]] asks. Then paste prompt 1 from [[Prompts]] and run the checks. Compare with [[Answers]] when you're done.
+5. **Keep the decision.** Write what you decided in a note called Decisions, inside `Group project/`, with [[Decision template]].
 
-```bash
-# macOS, Linux
-curl -fsSL https://claude.ai/install.sh | bash
-# Windows (PowerShell)
-irm https://claude.ai/install.ps1 | iex
-```
+**Done when** you've run prompts 1 and 5, every date and name in the answers is traced to a line, and asking "as of week 5" changed the answer.
 
-Open a new terminal and run `claude` to sign in.
-
-3. **Add the rules.** When Niv opens a folder, it creates a CLAUDE.md there if there isn't one, and it never replaces one you already have. Open that CLAUDE.md and paste the rules from **CLAUDE.md rules** at the end; don't replace the file. Not using Niv? Create a file called `CLAUDE.md` inside `Supplier test/` and paste the rules into it.
-4. **Open a terminal in `Supplier test/`.** On Mac or Windows, right-click an empty spot in Niv's sidebar, choose **Open in Terminal**, then run `cd "Supplier test"`. On Linux, `cd` into it yourself. Then run `claude`. Claude Code reads CLAUDE.md files from the folder it starts in and from the folders above it.
-5. **Predict, ask, check.** Write your own answer to prompt 1 first, as [[Check an answer]] asks. Then paste prompt 1 from [[Prompts]] and run the checks. Compare with [[Answers]] when you're done.
-
-**Done when** you've run prompt 1 and prompt 5, every number in Claude's answers is traced to a line, and asking again at 299 units changed the answer.
+On Mac or Windows, if the kit is open in Niv, right-click an empty spot in Niv's sidebar and choose **Open in Terminal**, then run `cd "Group project"`, to start a terminal agent there.
 
 > [!warning]
-> What Claude Code reads goes to Anthropic, under its terms. Practise with the sample notes before you point it at client or personal notes.
+> What your agent reads goes to the company that runs it, under its terms. Practise with the sample notes before you point it at client or personal notes.
+
+## For your own notes
+
+Open the CLAUDE.md or AGENTS.md in your own notes folder and paste the rules from [[Agent rules]] at the end. When Niv opens a folder, it creates both files if they aren't there, and it never replaces ones you already have, so add to them; don't overwrite them. Then use [[Your own sources]].
+
+## In Niv's chat
+
+Niv's chat runs the AI agent you already use, on your device, with your own account: Claude Code, Codex, OpenCode and others. Choose it in the menu under the message box, type **@** to bring a note into the message, and paste a prompt.
 
 ## Optional: niv mcp
 
-`niv mcp` gives Claude Code tools to list your notes, search them by words in their title or text, and read one by name. It can't change your notes. It can also read a Space's databases and change their rows. Claude Code reads the files without it.
-
-From inside `Supplier test/`:
-
-```bash
-claude mcp add niv -- niv mcp --folder "$PWD"
-```
-
-This adds niv for this folder only, and only for you. Start `claude` again in the same folder. Install niv and read more at [Niv MCP server](https://niv.md/mcp).
-
-## Using it in Niv's chat
-
-Niv's chat runs the Claude Code you installed, on your device, with your own account. Choose a Claude Code model in the menu under the message box, type **@** to bring a note into the message, and paste a prompt.
+`niv mcp` lets an agent that supports MCP list your notes, search them by words in their title or text, and read one by name. It can't change your notes. Your agent reads the files without it. Setup is at [Niv MCP server](https://niv.md/mcp).
 
 Niv is free on Mac, Windows and Linux; iOS and Android coming soon.
 

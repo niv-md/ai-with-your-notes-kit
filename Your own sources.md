@@ -14,20 +14,21 @@ niv:
 ---
 
 > [!tip] How to use this note (delete this box)
-> The same exercise with your own material. Fill it in from top to bottom; it takes one question and two sources.
-> **Done when:** the last section links a decision note, and every number in it is traced.
-> **Common mistake:** picking two sources that don't depend on each other. Choose a question you can only answer by reading both.
+> The same exercise with your own material. Fill it in from top to bottom; it takes one question and two or three notes.
+> **Done when:** the last section links a decision note, and every fact in it is traced.
+> **Common mistake:** asking a question one note can answer alone. Choose a question you can only answer by reading more than one.
 
-Use the prompts in [[Prompts]] and the checks in [[Check an answer]]. When you're done, write the result with [[Decision template]].
+Use the prompts in [[Prompts]], the rules in [[Agent rules]] and the checks in [[Check an answer]]. When you're done, write the result with [[Decision template]].
 
-## 1. Two sources
+## 1. Your sources
 
-Put both in one folder, as Markdown notes, and start `claude` in that folder.
+Put them in one folder, as Markdown notes, with the rules in its CLAUDE.md or AGENTS.md, and open your agent on that folder.
 
-- Source 1: [note name], [what it is: a quote, a spec, meeting notes]
+- Source 1: [note name], [what it is: a brief, a quote, a spec, meeting notes]
 - Source 2: [note name], [what it is]
+- Source 3, if you have one: [note name], [what it is]
 
-## 2. One question that needs both
+## 2. One question that needs more than one note
 
 [Your question.]
 
@@ -35,14 +36,14 @@ Put both in one folder, as Markdown notes, and start `claude` in that folder.
 
 [Your answer in one line, from the notes.]
 
-## 4. Claude's answer
+## 4. The agent's answer
 
 [Paste it.]
 
 ## 5. The checks
 
-- [ ] Every number has a note and a line
-- [ ] The edges are right: I asked again on the other side of [the edge]
+- [ ] Every fact has a note and a line
+- [ ] The edges are right: I asked again from the other side of [the edge]
 - [ ] Nothing was added
 
 What I found: [what was right, what was wrong, what the notes don't say]
