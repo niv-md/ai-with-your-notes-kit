@@ -2,6 +2,7 @@
 title: "CLAUDE.md rules that make Claude Code cite your notes"
 niv:
   version: 1
+  icon: ph:gear-six:fill:blue
   properties:
     - id: title
       label: Title

@@ -2,6 +2,7 @@
 title: "Answer key for the Claude Code supplier exercise"
 niv:
   version: 1
+  icon: ph:seal-check:fill:blue
   properties:
     - id: title
       label: Title

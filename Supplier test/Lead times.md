@@ -2,6 +2,7 @@
 title: "Supplier lead times: sample note for the exercise"
 niv:
   version: 1
+  icon: ph:timer:fill:blue
   properties:
     - id: title
       label: Title

@@ -2,6 +2,7 @@
 title: "Supplier B: sample quote for the Claude Code exercise"
 niv:
   version: 1
+  icon: ph:truck:fill:blue
   properties:
     - id: title
       label: Title

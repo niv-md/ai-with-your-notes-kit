@@ -2,6 +2,7 @@
 title: "Claude Code prompts that cite your notes"
 niv:
   version: 1
+  icon: ph:chat-text:fill:blue
   properties:
     - id: title
       label: Title

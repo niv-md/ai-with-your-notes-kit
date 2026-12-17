@@ -2,6 +2,7 @@
 title: "Claude Code with your notes kit: prompts, rules and checks"
 niv:
   version: 1
+  icon: ph:terminal-window:fill:blue
   properties:
     - id: title
       label: Title

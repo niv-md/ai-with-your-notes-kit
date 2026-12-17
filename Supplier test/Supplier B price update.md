@@ -2,6 +2,7 @@
 title: "Supplier B price update: sample email for the exercise"
 niv:
   version: 1
+  icon: ph:envelope-simple:fill:blue
   properties:
     - id: title
       label: Title

@@ -2,6 +2,7 @@
 title: "Decision record template with linked sources"
 niv:
   version: 1
+  icon: ph:scales:fill:blue
   properties:
     - id: title
       label: Title

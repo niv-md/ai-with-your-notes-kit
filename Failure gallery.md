@@ -2,6 +2,7 @@
 title: "Five wrong AI answers and the checks that catch them"
 niv:
   version: 1
+  icon: ph:warning-octagon:fill:blue
   properties:
     - id: title
       label: Title
