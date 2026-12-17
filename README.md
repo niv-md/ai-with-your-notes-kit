@@ -19,6 +19,11 @@ Ask any AI agent that can open a folder about your own Markdown notes, and get a
 
 Goes with the Niv Academy guide "Use any AI agent with your notes and make it cite sources".
 
+```niv:button
+label: Use any AI agent with your notes and make it cite sources
+link: [[Use any AI agent with your notes and make it cite sources]]
+```
+
 ## The rule
 
 Every answer names the note it came from and quotes the line. When the notes don't say something, the answer says so instead of guessing. Everything in this kit pushes your agent toward that rule, and gives you a way to check it.
