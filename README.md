@@ -5,7 +5,7 @@ niv:
   icon: ph:terminal-window:fill:blue
   cover:
     type: image
-    url: Attachments/academy/cover-claude-code-kit.png
+    url: Attachments/academy/cover-ai-with-your-notes-kit.png
   properties:
     - id: title
       label: Title
@@ -48,7 +48,10 @@ Every answer names the note it came from and quotes the line. When the notes don
    - ChatGPT app: add the folder to a project. [ChatGPT projects docs](https://learn.chatgpt.com/docs/projects)
    - Codex in a terminal: run `codex` in the folder. [Codex CLI docs](https://learn.chatgpt.com/docs/codex/cli)
    - OpenCode: run `opencode` in the folder. [OpenCode docs](https://opencode.ai/docs/)
-3. **The rules are already there.** `Group project/` has a CLAUDE.md, for Claude, and an AGENTS.md, for ChatGPT, Codex and OpenCode, with the same rules. Your agent reads the one it knows when it opens the folder.
+   - Cursor: open the folder in Cursor. [Cursor docs](https://cursor.com/docs)
+   - Grok: run `grok` in the folder. [Grok Build docs](https://docs.x.ai/build/overview)
+   - Antigravity, from Google: open the folder in Antigravity. [Antigravity docs](https://antigravity.google/docs)
+3. **The rules are already there.** `Group project/` has a CLAUDE.md, for Claude, and an AGENTS.md, for ChatGPT, Codex and OpenCode, with the same rules. Your agent reads the one it knows when it opens the folder. If your agent's docs name another file, copy the rules there.
 4. **Predict, ask, check.** Write your own answer to prompt 1 first, as [[Check an answer]] asks. Then paste prompt 1 from [[Prompts]] and run the checks. Compare with [[Answers]] when you're done.
 5. **Keep the decision.** Write what you decided in a note called Decisions, inside `Group project/`, with [[Decision template]].
 
@@ -65,7 +68,7 @@ Open the CLAUDE.md or AGENTS.md in your own notes folder and paste the rules fro
 
 ## In Niv's chat
 
-Niv's chat runs the AI agent you already use, on your device, with your own account: Claude Code, Codex, OpenCode and others. Choose it in the menu under the message box, type **@** to bring a note into the message, and paste a prompt.
+Niv's chat runs the AI agent you already use, on your device, with your own account: Claude Code, Codex, Cursor, Grok, OpenCode or Antigravity. Choose it in the menu under the message box, type **@** to bring a note into the message, and paste a prompt.
 
 ## Optional: niv mcp
 

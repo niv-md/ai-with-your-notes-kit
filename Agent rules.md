@@ -5,7 +5,7 @@ niv:
   icon: ph:gear-six:fill:blue
   cover:
     type: image
-    url: Attachments/academy/cover-pack-claude-code-practice.png
+    url: Attachments/academy/cover-pack-ai-with-your-notes-practice.png
   properties:
     - id: title
       label: Title
@@ -14,7 +14,7 @@ niv:
 ---
 
 > [!tip] How to use this note (delete this box)
-> Paste everything below the line at the end of the instruction file in your notes folder: CLAUDE.md for Claude, AGENTS.md for ChatGPT, Codex and OpenCode. Paste into both if you use more than one. Niv creates both files when it opens a folder and never replaces ones you have, so add to them; don't overwrite them.
+> Paste everything below the line at the end of the instruction file in your notes folder: CLAUDE.md for Claude, AGENTS.md for ChatGPT, Codex and OpenCode, or the file your agent's docs name. Paste into both if you use more than one. Niv creates both files when it opens a folder and never replaces ones you have, so add to them; don't overwrite them.
 > **Done when:** you ask a question the notes can't answer, and your agent says "The notes don't say".
 > **Common mistake:** opening your agent in a different folder from the one with the instruction file. Open it in the notes folder.
 

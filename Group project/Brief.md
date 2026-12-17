@@ -5,7 +5,7 @@ niv:
   icon: ph:file-text:fill:blue
   cover:
     type: image
-    url: Attachments/academy/cover-pack-claude-code-practice.png
+    url: Attachments/academy/cover-pack-ai-with-your-notes-practice.png
   properties:
     - id: title
       label: Title
