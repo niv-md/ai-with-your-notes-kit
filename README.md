@@ -3,6 +3,9 @@ title: "Claude Code with your notes kit: prompts, rules and checks"
 niv:
   version: 1
   icon: ph:terminal-window:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-claude-code-kit.png
   properties:
     - id: title
       label: Title
